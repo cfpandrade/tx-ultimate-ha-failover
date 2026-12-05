@@ -365,7 +365,7 @@ tx-ultimate-ha-failover/
 - Check `ha_url` is correct and accessible from device
 - Verify `ha_api_token` in secrets.yaml starts with "Bearer "
 - If `ha_verify_ssl: "true"`, make sure Home Assistant presents a certificate trusted by the device
-- Test: `curl -H "Authorization: Bearer YOUR_TOKEN" https://home-assistant.local:8123/api/`
+- Test: `curl -H "Authorization: Bearer <token>" https://home-assistant.local:8123/api/`
 
 ### Buttons don't work in normal mode
 - This is **correct** - buttons should trigger HA automations
